@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CargoFlow — Відстеження</title>
+  <link rel="icon" href="images/placeholder.png" type="image/png" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="logo">
+        <img src="images/placeholder.png" alt="Логотип CargoFlow UA" width="40" height="40" />
+        <span>CargoFlow</span>
+      </a>
+      <nav aria-label="Головне меню">
+        <ul class="nav">
+          <li><a href="index.html">Головна</a></li>
+          <li><a href="about.html">Про нас</a></li>
+          <li><a href="tracking.html" aria-current="page">Відстеження</a></li>
+          <li><a href="quote.html">Квота</a></li>
+          <li><a href="contact.html">Контакти</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <h1>Відстеження відправлення</h1>
+    <form action="#" method="get" aria-label="Форма відстеження">
+      <label for="track">Номер відправлення</label>
+      <input id="track" name="id" type="text" required inputmode="numeric" placeholder="CF-123456" />
+      <button type="submit">Перевірити статус</button>
+    </form>
+
+    <section aria-live="polite" class="status">
+      <h2>Статус</h2>
+      <p>Введіть номер і натисніть «Перевірити статус», щоб побачити результат.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <p>&copy; <span id="year"></span> CargoFlow.</p>
+      <ul class="footer-nav">
+        <li><a href="#">Політика конфіденційності</a></li>
+        <li><a href="#">Умови використання</a></li>
+      </ul>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

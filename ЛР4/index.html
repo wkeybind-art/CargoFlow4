@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CargoFlow — Головна</title>
+  <link rel="icon" href="images/placeholder.png" type="image/png" />
+  <link rel="stylesheet" href="css/style.css" />
+  <meta name="description" content="CargoFlow — логістика та вантажні перевезення. Розрахунок вартості й відстеження відправлень." />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="logo" aria-label="На головну">
+        <img src="images/placeholder.png" alt="Логотип CargoFlow UA" width="40" height="40" />
+        <span>CargoFlow</span>
+      </a>
+      <nav aria-label="Головне меню">
+        <ul class="nav">
+          <li><a href="index.html" aria-current="page">Головна</a></li>
+          <li><a href="about.html">Про нас</a></li>
+          <li><a href="tracking.html">Відстеження</a></li>
+          <li><a href="quote.html">Квота</a></li>
+          <li><a href="contact.html">Контакти</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container">
+        <h1>Надійна логістика для вашого бізнесу</h1>
+        <p>Доставляємо швидко, безпечно та прозоро. Розрахуйте вартість і відстежуйте відправлення онлайн.</p>
+        <p class="actions">
+          <a class="btn" href="quote.html">Отримати квоту</a>
+          <a class="btn-outline" href="tracking.html">Відстежити</a>
+        </p>
+      </div>
+    </section>
+
+    <section class="features">
+      <div class="container">
+        <h2>Наші ключові можливості</h2>
+        <ul class="cards">
+          <li class="card">
+            <h3>Міжнародні перевезення</h3>
+            <p>Сухопутні, морські та авіа — оберемо оптимальний маршрут під ваш запит.</p>
+          </li>
+          <li class="card">
+            <h3>Складська логістика</h3>
+            <p>Зберігання, комплектація, крос-докінг — повний спектр послуг.</p>
+          </li>
+          <li class="card">
+            <h3>Митне оформлення</h3>
+            <p>Супровід документів і допомога на всіх етапах переміщення вантажів.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="tracking">
+      <div class="container">
+        <h2>Швидке відстеження</h2>
+        <form action="tracking.html" method="get" aria-label="Форма відстеження">
+          <label for="tracking-number">Номер відправлення</label>
+          <input id="tracking-number" name="id" type="text" required inputmode="numeric" placeholder="Напр., CF-123456" />
+          <button type="submit">Відстежити</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="container">
+        <h2>Потрібна консультація?</h2>
+        <p>Наші менеджери підкажуть оптимальне рішення та розрахують вартість.</p>
+        <p><a class="btn" href="contact.html">Зв’язатися</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <p>&copy; <span id="year"></span> CargoFlow. Усі права захищено.</p>
+      <ul class="footer-nav">
+        <li><a href="#">Політика конфіденційності</a></li>
+        <li><a href="#">Умови використання</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

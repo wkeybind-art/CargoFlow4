@@ -1,0 +1,19 @@
+button,.btn,.btn-outline{
+  display:inline-block;font:inherit;font-weight:600;border-radius:6px;
+  padding:10px 14px;border:1px solid var(--brand)
+}
+button,.btn{background:var(--brand);color:#fff}
+.btn-outline{background:transparent;color:var(--brand)}
+.btn+.btn-outline{margin-left:8px}
+
+.form-grid{display:grid;gap:10px;grid-template-columns:1fr}
+.form-grid label{font-weight:600}
+input,select,textarea{
+  width:100%;min-height:44px;padding:8px 10px;border:1px solid var(--border);
+  border-radius:6px;font:inherit;background:#fff;color:var(--text)
+}
+
+input:invalid,select:invalid,textarea:invalid{border-color:#e5484d}
+input:valid,select:valid,textarea:valid{border-color:#28a745}
+.form-hint{color:var(--muted);font-size:.9rem}
+.form-actions{margin-top:6px}
